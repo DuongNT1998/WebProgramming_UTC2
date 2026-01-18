@@ -1,0 +1,86 @@
+D:\WebLayout(C7)\bin\WebLayout(C7).dll.config
+D:\WebLayout(C7)\bin\WebLayout(C7).dll
+D:\WebLayout(C7)\bin\WebLayout(C7).pdb
+D:\WebLayout(C7)\bin\roslyn\csc.exe
+D:\WebLayout(C7)\bin\roslyn\csc.exe.config
+D:\WebLayout(C7)\bin\roslyn\csc.rsp
+D:\WebLayout(C7)\bin\roslyn\csi.exe
+D:\WebLayout(C7)\bin\roslyn\csi.exe.config
+D:\WebLayout(C7)\bin\roslyn\csi.rsp
+D:\WebLayout(C7)\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\WebLayout(C7)\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\WebLayout(C7)\bin\roslyn\Microsoft.Managed.Core.targets
+D:\WebLayout(C7)\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\WebLayout(C7)\bin\roslyn\System.Collections.Immutable.dll
+D:\WebLayout(C7)\bin\roslyn\System.Reflection.Metadata.dll
+D:\WebLayout(C7)\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\WebLayout(C7)\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\WebLayout(C7)\bin\roslyn\vbc.exe
+D:\WebLayout(C7)\bin\roslyn\vbc.exe.config
+D:\WebLayout(C7)\bin\roslyn\vbc.rsp
+D:\WebLayout(C7)\bin\roslyn\VBCSCompiler.exe
+D:\WebLayout(C7)\bin\roslyn\VBCSCompiler.exe.config
+D:\WebLayout(C7)\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\WebLayout(C7)\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\WebLayout(C7)\obj\Debug\WebLayout(C7).csproj.AssemblyReference.cache
+D:\WebLayout(C7)\obj\Debug\WebLayout(C7).csproj.CoreCompileInputs.cache
+D:\WebLayout(C7)\obj\Debug\WebLayou.4D41D8C2.Up2Date
+D:\WebLayout(C7)\obj\Debug\WebLayout(C7).dll
+D:\WebLayout(C7)\obj\Debug\WebLayout(C7).pdb
+D:\WebLayout(C7)\bin\EntityFramework.dll
+D:\WebLayout(C7)\bin\EntityFramework.xml
+D:\WebLayout(C7)\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+D:\WebLayout(C7)\bin\roslyn\System.Buffers.dll
+D:\WebLayout(C7)\bin\roslyn\System.Memory.dll
+D:\WebLayout(C7)\bin\roslyn\System.Numerics.Vectors.dll
+D:\WebLayout(C7)\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\obj\Debug\WebLayout(C7).csproj.AssemblyReference.cache
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\obj\Debug\WebLayout(C7).csproj.CoreCompileInputs.cache
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\obj\Debug\WebLayout(C7).dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\obj\Debug\WebLayout(C7).pdb
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\WebLayout(C7).dll.config
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\WebLayout(C7).dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\WebLayout(C7).pdb
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\csc.exe
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\csc.exe.config
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\csc.rsp
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\csi.exe
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\csi.exe.config
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\csi.rsp
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Buffers.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Collections.Immutable.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Memory.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Numerics.Vectors.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Reflection.Metadata.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\vbc.exe
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\vbc.exe.config
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\vbc.rsp
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\VBCSCompiler.exe
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\roslyn\VBCSCompiler.exe.config
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\EntityFramework.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\EntityFramework.xml
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Tài liệu giảng dạy UIT\Tài liệu UTC2\Lập trình Web (ASP.NET)\Tài liệu - DuongNT\Ly Thuyet\WebwithDataBase_KeoTha_C8\obj\Debug\WebLayou.4D41D8C2.Up2Date
